@@ -1,0 +1,26 @@
+# Copy this file to config.toml and edit it. Only `games` is required.
+# config/defaults.toml lists every key with its default value.
+
+# The folder igir sorts in place.
+games = "/path/to/Games"
+
+# Folders inside Games that igir must not read. "WiiU/*" skips the folders inside
+# WiiU and still reads the files directly in it.
+# skip_dirs = ["NSW", "WiiU/*"]
+
+# Use your own igir install, not the newest release from npm. Works offline.
+# igir = ["igir"]
+
+# Your own copies of folders.tsv, platforms.tsv, boards.tsv or separate.tsv.
+# tables = "tables"
+
+# Spanish before English on the Europe-first platforms.
+# [profile.europe-first]
+# languages = ["ES", "EN"]
+
+# One more DAT source: put its DAT packs in dats/Redump-Sony/ and list its
+# systems in platforms.tsv with the source "Redump-Sony".
+# [pass.sony-discs]
+# source = "Redump-Sony"
+# threads = 2
+# sort_args = ["--merge-discs"]

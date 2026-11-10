@@ -1,0 +1,8 @@
+node_modules/
+dats/
+reports/
+igir.cache
+config.toml
+__pycache__/
+.DS_Store
+.playwright-mcp/

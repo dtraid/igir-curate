@@ -1,0 +1,59 @@
+# Systems the scripts use. Format: source <TAB> DAT name [<TAB> download code]
+#
+#   prepare_dats.py unpacks only these DATs from the zips in dats/. The other
+#   DATs in a pack are ignored. A listed system without a DAT gets a warning.
+#   update-dats.sh downloads the Redump and FBNeo DATs listed here. For Redump
+#   the code is the end of the download URL, http://redump.org/datfile/<code>/.
+#   For FBNeo it is the file name in https://github.com/libretro/FBNeo/tree/master/dats.
+#   No-Intro names are the DAT names without " (Parent-Clone)". The folder in
+#   Games comes from folders.tsv.
+# Run folders.sh to see what the scripts will use.
+
+# Nintendo cartridges and handhelds (No-Intro)
+No-Intro	Nintendo - Nintendo Entertainment System (Headered)
+No-Intro	Nintendo - Family Computer Disk System (FDS)
+No-Intro	Nintendo - Super Nintendo Entertainment System
+No-Intro	Nintendo - Satellaview
+No-Intro	Nintendo - Nintendo 64 (BigEndian)
+No-Intro	Nintendo - Nintendo 64DD
+No-Intro	Nintendo - Game Boy
+No-Intro	Nintendo - Game Boy Color
+No-Intro	Nintendo - Game Boy Advance
+No-Intro	Nintendo - Game Boy Advance (Multiboot)
+No-Intro	Nintendo - Virtual Boy
+No-Intro	Nintendo - Nintendo DS (Decrypted)
+No-Intro	Nintendo - Nintendo DS (Download Play)
+No-Intro	Nintendo - Nintendo DSi (Decrypted)
+No-Intro	Nintendo - Nintendo DSi (Digital)
+No-Intro	Nintendo - Nintendo DSi (Digital) (CDN) (Decrypted)
+No-Intro	Nintendo - Nintendo 3DS (Decrypted)
+No-Intro	Nintendo - Nintendo 3DS (Digital) (CDN)
+No-Intro	Nintendo - New Nintendo 3DS (Decrypted)
+No-Intro	Nintendo - Wii (Digital) (CDN)
+No-Intro	Nintendo - Wii U (Digital) (CDN)
+
+# Sega cartridges (No-Intro)
+No-Intro	Sega - Master System - Mark III
+No-Intro	Sega - Game Gear
+No-Intro	Sega - Mega Drive - Genesis
+No-Intro	Sega - 32X
+
+# Nintendo discs (Redump). A guest download gets an older DAT than a logged-in one.
+# Wii U has no guest download (redump.org: System "wiiu" doesn't exist), so no code.
+Redump	Nintendo - GameCube	gc
+Redump	Nintendo - Wii	wii
+Redump	Nintendo - Wii U
+
+# Sega discs (Redump)
+Redump	Sega - Mega CD & Sega CD	mcd
+
+# Arcade (FBNeo). One DAT holds every arcade board. lib/boards.tsv splits it by board:
+# Neo Geo sets (MVS and AES are the same sets, AES mode is a BIOS choice in the emulator)
+# go to NEOGEO, every other board to ARCADE.
+FBNeo	FinalBurn Neo - Arcade Games	FinalBurn Neo (ClrMame Pro XML, Arcade only).dat
+
+# Examples of systems you can add (No-Intro):
+#No-Intro	NEC - PC Engine - TurboGrafx-16
+#No-Intro	SNK - NeoGeo Pocket Color
+#No-Intro	Bandai - WonderSwan Color
+#No-Intro	Nintendo - Pokemon Mini

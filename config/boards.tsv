@@ -1,0 +1,12 @@
+# Arcade boards (FBNeo). The FBNeo "Arcade only" DAT holds every arcade board in one
+# file. lib/prepare_dats.py splits it into one DAT per row, by the driver file of each
+# set (the sourcefile attribute: neogeo/d_neogeo.cpp, capcom/d_cps2.cpp, ...).
+# Format: driver glob <TAB> DAT name. The first matching row wins. * matches every driver.
+# A set that matches no row is not unpacked. The Games folder of each DAT name comes
+# from lib/folders.tsv. Run folders.sh to see the split, then sort.sh to apply it.
+#
+# More rows give more folders, for example:
+#capcom/d_cps1.cpp	FinalBurn Neo - CPS1 Games
+#capcom/d_cps2*.cpp	FinalBurn Neo - CPS2 Games
+neogeo/d_neogeo.cpp	FinalBurn Neo - Neo Geo Games
+*	FinalBurn Neo - Arcade Games

@@ -1,0 +1,7 @@
+# Games that No-Intro lists as a clone of another game, but that are different games.
+# The dedupe step and the suggestions treat a clone as a version of its parent. A game listed
+# here loses its cloneof in the processed DAT and becomes its own game: the scripts never set it
+# aside for its former parent and never suggest the parent instead of it.
+# Format: DAT name <TAB> game name, both as written in the DAT. The DAT name without " (Parent-Clone)".
+# List the clone, the game whose line in the DAT has cloneof. Run ./folders.sh to check the table.
+Nintendo - Nintendo DS (Decrypted)	Osu! Tatakae! Ouendan (Japan)

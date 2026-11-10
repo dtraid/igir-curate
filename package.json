@@ -1,0 +1,20 @@
+{
+  "name": "igir-curate",
+  "version": "0.1.0",
+  "description": "Sort a ROM collection with igir, keep one preferred version of each game, and list better versions you do not own.",
+  "license": "MIT",
+  "author": "dtraid",
+  "repository": { "type": "git", "url": "git+https://github.com/dtraid/igir-curate.git" },
+  "type": "module",
+  "bin": { "igir-curate": "src/cli.ts" },
+  "files": ["src", "config", "config.example.toml", "README.md", "LICENSE"],
+  "engines": { "bun": ">=1.2.0" },
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,188 @@
+# Games folder for each DAT. Format: DAT name <TAB> folder name.
+# The folder names are No-Intro's official abbreviations:
+# https://wiki.no-intro.org/index.php?title=Systems
+#
+# How a DAT gets its folder (lib/prepare_dats.py):
+#   1. " (Parent-Clone)" is dropped from the DAT name.
+#   2. An exact entry wins: "Nintendo - Game Boy Advance (e-Reader)" -> "e-READER".
+#   3. Else the trailing "(...)" groups are dropped one at a time until an entry
+#      matches. The dropped groups are not kept, so all variants of a platform
+#      share one folder: "Nintendo - Nintendo 3DS (Digital) (CDN)" -> "3DS",
+#      "Nintendo - Nintendo DSi (Decrypted)" and "(Digital) (CDN) (Decrypted)" -> "DSi".
+#   4. Else the folder is the full DAT name: "Nintendo - Wallpapers".
+# After an edit, run sort.sh: igir moves the games to the new folders.
+# Run folders.sh to list the folder of every DAT.
+
+# Nintendo
+Nintendo - Nintendo Entertainment System	NES
+Nintendo - Family Computer Disk System	FDS
+Nintendo - Family BASIC	NBASIC
+Nintendo - Family Computer Network System	FAMNET
+Nintendo - Super Nintendo Entertainment System	SNES
+Nintendo - Satellaview	SATELLA
+Nintendo - Sufami Turbo	SUFAMI
+Nintendo - Nintendo 64	N64
+Nintendo - Nintendo 64DD	N64DD
+Nintendo - Game Boy	GB
+Nintendo - Game Boy Color	GBC
+Nintendo - Game Boy Advance	GBA
+Nintendo - Game Boy Advance (e-Reader)	e-READER
+Nintendo - Game Boy Advance (Play-Yan)	PY
+Nintendo - Virtual Boy	VBOY
+Nintendo - Pokemon Mini	P-MINI
+Nintendo - Game & Watch	GWATCH
+Nintendo - Nintendo DS	NDS
+Nintendo - Nintendo DSi	DSi
+Nintendo - Nintendo 3DS	3DS
+Nintendo - New Nintendo 3DS	NEW3DS
+Nintendo - Nintendo GameCube	NGC
+Nintendo - GameCube	NGC
+Nintendo - Wii	Wii
+Nintendo - Wii U	WiiU
+Nintendo - Nintendo Switch	NSW
+Nintendo - amiibo	AMIIBO
+Nintendo - Kiosk Video Compact Flash	NKIOSK
+Nintendo - Misc	N_MISC
+iQue - iQue	IQUE
+Seta - Aleck64	A64
+
+# Arcade (FBNeo). No-Intro has no arcade abbreviations. lib/boards.tsv splits the FBNeo
+# Arcade DAT into these DAT names; NEOGEO is the FBNeo system name.
+FinalBurn Neo - Neo Geo Games	NEOGEO
+FinalBurn Neo - Arcade Games	ARCADE
+
+# Sega
+Sega - SG-1000 - SC-3000	SG-1000
+Sega - Master System - Mark III	SMS
+Sega - Game Gear	GG
+Sega - Mega Drive - Genesis	SMD
+Sega - 32X	32X
+Sega - PICO	PICO
+Sega - Beena	BEENA
+Sega - Dreamcast	DREAM
+Sega - Saturn	SAT
+Sega - Mega CD & Sega CD	SEGACD
+
+# NEC
+NEC - PC Engine - TurboGrafx-16	PCE
+NEC - PC Engine SuperGrafx	S-GRAFX
+NEC - PC Engine CD & TurboGrafx CD	NEC_CD
+NEC - PC-88	PC88
+NEC - PC-98	PC98
+
+# SNK
+SNK - NeoGeo Pocket	NGP
+SNK - NeoGeo Pocket Color	NGPC
+
+# Bandai
+Bandai - WonderSwan	WS
+Bandai - WonderSwan Color	WSC
+Bandai - Design Master Denshi Mangajuku	DMAST
+Bandai - Gundam RX-78	RX78
+
+# Atari
+Atari - Atari 2600	2600
+Atari - Atari 5200	5200
+Atari - Atari 7800	7800
+Atari - Atari Jaguar	JAGUAR
+Atari - Atari Lynx	LYNX
+Atari - Atari ST	ST
+Atari - 8-bit Family	A8
+
+# Sony
+Sony - PlayStation	PS1
+Sony - PlayStation 2	PS2
+Sony - PlayStation 3	PS3
+Sony - PlayStation 4	PS4
+Sony - PlayStation 5	PS5
+Sony - PlayStation Portable	PSP
+Sony - PlayStation Vita	VITA
+Sony - PlayStation Mobile	PSM
+
+# Microsoft
+Microsoft - Xbox	XBOX
+Microsoft - Xbox 360	X360
+Microsoft - Xbox One	XONE
+Microsoft - MSX	MSX
+Microsoft - MSX2	MSX2
+
+# Commodore
+Commodore - Commodore 64	C64
+Commodore - Amiga	AMIGA
+Commodore - VIC-20	VIC-20
+Commodore - Plus-4	PLUS-4
+
+# Other consoles and handhelds
+Panasonic - 3DO Interactive Multiplayer	3DO
+Philips - CD-i	CDI
+Philips - Videopac+	VIDEOPAC
+Coleco - ColecoVision	COLECOV
+Mattel - Intellivision	I-VISION
+Magnavox - Odyssey 2	ODY2
+GCE - Vectrex	VECTREX
+Fairchild - Channel F	CHAN-F
+Emerson - Arcadia 2001	ARC2001
+Bally - Astrocade	ASTRO
+RCA - Studio II	STUDIO-II
+Interton - VC 4000	VC4K
+Entex - Adventure Vision	ADV-VISION
+APF - MP-1000	MP1000
+APF - Imagination Machine	IMAGI
+Epoch - Super Cassette Vision	SC-VISION
+Epoch - Game Pocket Computer	GPC
+Casio - Loopy	LOOPY
+Casio - PV-1000	PV-1000
+Bit Corporation - Gamate	GAMATE
+Hartung - Game Master	G-MASTER
+Watara - Supervision	S-VISION
+Welback - Mega Duck	DUCK
+Tiger - Game.com	GAME-COM
+Nokia - N-Gage	NOKIA
+Funtech - Super Acan	S-ACAN
+Benesse - Pocket Challenge V2	PCHAL2
+Benesse - Pocket Challenge W	PCHALW
+Konami - Picno	PICNO
+VM Labs - NUON	NUON
+GamePark - GP32	GP32
+GamePark - GP2X	GP2X
+Ouya - Ouya	OUYA
+Zeebo - Zeebo	ZEEBO
+VTech - V.Smile	V-SMILE
+VTech - CreatiVision	C-VISION
+VTech - Mobigo	MOBIGO
+Nichibutsu - My Vision	MVIS
+Yamaha - Copera	COPE
+Fukutake Publishing - StudyBox	STBOX
+LeapFrog - LeapPad	LPAD
+LeapFrog - Leapster Learning Game System	LFROG
+
+# Computers. No-Intro abbreviates "Apple - I" as "I"; too short for a folder.
+Amstrad - CPC	CPC
+Sinclair - ZX Spectrum +3	ZX3
+Apple - I	Apple I
+Apple - II	A2
+Apple - II Plus	A2P
+Apple - IIe	A2E
+Apple - IIGS	A2GS
+Apple - Macintosh	MC
+Apple-Bandai - Pippin	PIPP
+IBM - PC and Compatibles	PC
+Fujitsu - FM Towns	FMT
+Fujitsu - FM-7	FM7
+Fujitsu - FMR50	FMR50
+Sharp - X68000	X68000
+Sharp - X1	X1
+Acorn - Archimedes	ARCHI
+Acorn - Atom	ATOM
+Acorn - Risc PC	RISC
+ACT - Apricot PC Xi	APRI
+Luxor - ABC 800	ABC800
+TeleNova - Compis	COMPIS
+Toshiba - Pasopia	PASO
+Toshiba - Visicom	VISICOM
+
+# Mobile
+Mobile - J2ME	J2ME
+Mobile - Palm OS	PALM
+Mobile - Pocket PC	PPC
+Mobile - Symbian	SYMBIAN
